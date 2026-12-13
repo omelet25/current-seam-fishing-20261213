@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Current Seam — Read the Drift</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game-canvas" width="1280" height="720" tabindex="0"
+    aria-label="Current Seam fishing game. Aim with the mouse or arrow keys, hold and release Space or the mouse button to cast, mend the line while the fly drifts along the current seam, press Space when a fish bites, then hold to reel while watching line tension."></canvas>
+  <p id="status-line" class="screen-reader-only" aria-live="polite">Loading the river…</p>
+  <noscript><p id="no-script">Current Seam needs JavaScript enabled to play.</p></noscript>
+</main>
+<script type="module" src="src/main-loop.js"></script>
+</body>
+</html>
